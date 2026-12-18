@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850" role="img" aria-label="Lorem Mora">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf5ff"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <linearGradient id="pouch" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#6b21a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="850" rx="28" fill="url(#cardBg)"/>
+  <circle cx="300" cy="360" r="210" fill="#d8b4fe" opacity="0.3"/>
+  <rect x="135" y="135" width="330" height="470" rx="34" fill="url(#pouch)"/>
+  <rect x="165" y="105" width="270" height="44" rx="14" fill="#581c87"/>
+  <rect x="155" y="160" width="290" height="260" rx="24" fill="#ffffff" opacity="0.14"/>
+  <rect x="200" y="182" width="200" height="36" rx="18" fill="#ffffff"/>
+  <text x="300" y="206" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#6b21a8">LOREM FRUTAS</text>
+  <!-- Fruit illustration (blackberry cluster) -->
+  <g transform="translate(300, 325)">
+    <path d="M-24 -66 C-6 -86, 6 -86, 24 -66 C8 -56, -8 -56, -24 -66 Z" fill="#4ade80"/>
+    <circle cx="-24" cy="-24" r="22" fill="#f3e8ff"/>
+    <circle cx="24" cy="-24" r="22" fill="#f3e8ff"/>
+    <circle cx="0" cy="-34" r="22" fill="#ffffff"/>
+    <circle cx="-30" cy="14" r="22" fill="#ffffff"/>
+    <circle cx="30" cy="14" r="22" fill="#ffffff"/>
+    <circle cx="0" cy="10" r="24" fill="#e9d5ff"/>
+    <circle cx="-16" cy="50" r="21" fill="#f3e8ff"/>
+    <circle cx="16" cy="50" r="21" fill="#f3e8ff"/>
+    <circle cx="0" cy="64" r="19" fill="#ffffff"/>
+  </g>
+  <text x="300" y="485" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">MORA</text>
+  <text x="300" y="524" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#f3e8ff">Pulpa 100% Demo · 250g</text>
+  <rect x="220" y="548" width="160" height="32" rx="16" fill="#ffffff" opacity="0.22"/>
+  <text x="300" y="570" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">LOREM IPSUM</text>
+  <text x="300" y="695" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#581c87">Lorem Mora</text>
+  <text x="300" y="738" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="19" fill="#6b21a8">Tempor incididunt labore</text>
+  <text x="300" y="790" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2" fill="#9333ea">MUESTRA PORTAFOLIO</text>
+</svg>

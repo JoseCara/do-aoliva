@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850" role="img" aria-label="Lorem Kiwi">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7fee7"/>
+      <stop offset="100%" stop-color="#ecfccb"/>
+    </linearGradient>
+    <linearGradient id="pouch" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#65a30d"/>
+      <stop offset="100%" stop-color="#3f6212"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="850" rx="28" fill="url(#cardBg)"/>
+  <circle cx="300" cy="360" r="210" fill="#bef264" opacity="0.3"/>
+  <rect x="135" y="135" width="330" height="470" rx="34" fill="url(#pouch)"/>
+  <rect x="165" y="105" width="270" height="44" rx="14" fill="#365314"/>
+  <rect x="155" y="160" width="290" height="260" rx="24" fill="#ffffff" opacity="0.14"/>
+  <rect x="200" y="182" width="200" height="36" rx="18" fill="#ffffff"/>
+  <text x="300" y="206" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#3f6212">LOREM FRUTAS</text>
+  <!-- Fruit illustration (kiwi slice) -->
+  <g transform="translate(300, 325)">
+    <circle cx="0" cy="4" r="74" fill="#f7fee7"/>
+    <circle cx="0" cy="4" r="56" fill="#bef264"/>
+    <circle cx="0" cy="4" r="22" fill="#f7fee7"/>
+    <circle cx="0" cy="-32" r="4" fill="#365314"/>
+    <circle cx="26" cy="-20" r="4" fill="#365314"/>
+    <circle cx="34" cy="6" r="4" fill="#365314"/>
+    <circle cx="24" cy="30" r="4" fill="#365314"/>
+    <circle cx="0" cy="40" r="4" fill="#365314"/>
+    <circle cx="-24" cy="30" r="4" fill="#365314"/>
+    <circle cx="-34" cy="6" r="4" fill="#365314"/>
+    <circle cx="-26" cy="-20" r="4" fill="#365314"/>
+  </g>
+  <text x="300" y="485" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">KIWI</text>
+  <text x="300" y="524" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#ecfccb">Pulpa 100% Demo · 250g</text>
+  <rect x="220" y="548" width="160" height="32" rx="16" fill="#ffffff" opacity="0.22"/>
+  <text x="300" y="570" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">LOREM IPSUM</text>
+  <text x="300" y="695" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#365314">Lorem Kiwi</text>
+  <text x="300" y="738" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="19" fill="#3f6212">Quis nostrud exercitation</text>
+  <text x="300" y="790" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2" fill="#65a30d">MUESTRA PORTAFOLIO</text>
+</svg>

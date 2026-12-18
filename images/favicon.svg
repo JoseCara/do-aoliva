@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="fruitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b35"/>
+      <stop offset="100%" stop-color="#e83f6f"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dc229"/>
+      <stop offset="100%" stop-color="#4e9a14"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#1e293b"/>
+  <!-- Leaf -->
+  <path d="M32 18 C32 10, 42 8, 46 13 C42 19, 36 20, 32 18 Z" fill="url(#leafGrad)"/>
+  <path d="M32 18 C28 11, 20 11, 18 16 C23 20, 29 20, 32 18 Z" fill="#8cd92e"/>
+  <!-- Stylized fruit -->
+  <circle cx="32" cy="36" r="16" fill="url(#fruitGrad)"/>
+  <path d="M23 30 C25 25, 30 24, 34 25" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.55"/>
+  <circle cx="38" cy="38" r="2.2" fill="#ffffff" opacity="0.7"/>
+  <circle cx="30" cy="43" r="1.8" fill="#ffffff" opacity="0.6"/>
+</svg>
