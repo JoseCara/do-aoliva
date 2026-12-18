@@ -45,6 +45,7 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 	<div class="collapse navbar-collapse top-nav w3l" id="bs-example-navbar-collapse-1">
 		<ul class="nav navbar-nav linkEffects linkHoverEffect_11 custom-menu">
 			<li><a href="index.html"><span>Inicio</span></a></li>
+			<li><a href="index.html#team"><span>Productos</span></a></li>
 			<li><a href="frutas.html"><span>Ficha Técnica</span></a></li>
 			<li class="agile_active"><a href="nosotros.html"><span>Nosotros</span></a></li>
 			<li><a href="#contact" class="scroll"><span>Contacto</span></a></li>
@@ -151,17 +152,18 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 <!-- Video Modal -->
 <div class="tooltip-content">
 	<div class="modal fade features-modal" id="myModal" tabindex="-1" role="dialog" aria-hidden="true">
-		<div class="modal-dialog modal-md">
+		<div class="modal-dialog modal-lg">
 			<div class="modal-content">
 				<div class="modal-header">
 					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
-					<h4 class="modal-title">Video Institucional (Demo)</h4>
+					<h4 class="modal-title">Video Institucional · Lorem Frutas (Demo)</h4>
 				</div>
 				<div class="modal-body">
-					<div class="demo-video-placeholder">
-						<i class="fa fa-play-circle-o" aria-hidden="true"></i>
-						<h4>Vista previa de video ficticio</h4>
-						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Espacio reservado para video corporativo en portafolio.</p>
+					<div class="demo-video-wrapper">
+						<video id="demo-video" controls playsinline preload="metadata" poster="images/hero-main.jpg">
+							<source src="videos/video-institucional.mp4" type="video/mp4">
+							Tu navegador no soporta la reproducción de video HTML5.
+						</video>
 					</div>
 				</div>
 			</div>
@@ -288,6 +290,20 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 		$(alertSelector).fadeIn();
 		event.target.reset();
 	}
+
+	$('#myModal').on('shown.bs.modal', function () {
+		var video = document.getElementById('demo-video');
+		if (video) {
+			var p = video.play();
+			if (p && p.catch) p.catch(function () {});
+		}
+	}).on('hidden.bs.modal', function () {
+		var video = document.getElementById('demo-video');
+		if (video) {
+			video.pause();
+			video.currentTime = 0;
+		}
+	});
 </script>
 <script src="js/SmoothScroll.min.js"></script>
 <script type="text/javascript" src="js/bootstrap.js"></script>

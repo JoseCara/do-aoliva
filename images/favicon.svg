@@ -9,7 +9,7 @@
       <stop offset="100%" stop-color="#4e9a14"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="#1e293b"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#231d19"/>
   <!-- Leaf -->
   <path d="M32 18 C32 10, 42 8, 46 13 C42 19, 36 20, 32 18 Z" fill="url(#leafGrad)"/>
   <path d="M32 18 C28 11, 20 11, 18 16 C23 20, 29 20, 32 18 Z" fill="#8cd92e"/>
